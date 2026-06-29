@@ -27,10 +27,6 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-
 ### About
 
 Hi, I'm **5oir5bif**.
@@ -38,24 +34,6 @@ Hi, I'm **5oir5bif**.
 I'm a self-driven tech enthusiast focused on **web development**, **trading systems**, and **blockchain technology**. My current work sits around the intersection of AI tooling, product interfaces, DeFi, and small experiments that turn rough ideas into usable software.
 
 I like projects that feel practical, local-first, and slightly personal: tools that remove friction, dashboards that make complex data readable, and interfaces with tiny moments of character.
-
-    </td>
-    <td width="42%" valign="top">
-
-### Signal
-
-```txt
-alias        5oir5bif
-focus        AI x Software x DeFi
-stack        React / Next.js / Rust
-craft        interfaces, automation, trading
-status       caffeinated and shipping
-hello        Ciallo~(∠・ω< )⌒★
-```
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -115,42 +93,13 @@ hello        Ciallo~(∠・ω< )⌒★
 
 ---
 
-### Operating Mode
-
-```mermaid
-flowchart LR
-    A["Idea"] --> B["Prototype"]
-    B --> C["Interface"]
-    C --> D["Local tool"]
-    D --> E["Refine"]
-    E --> B
-
-    X["Market / DeFi signal"] --> Y["Data shape"]
-    Y --> Z["Trading hypothesis"]
-    Z --> E
-```
-
----
-
-### GitHub Pulse
-
-<div align="center">
-
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=5oir5bif&show_icons=true&hide_border=true&title_color=c98845&icon_color=c98845&text_color=52616b&bg_color=f6f7f2" alt="5oir5bif GitHub stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=5oir5bif&layout=compact&hide_border=true&title_color=c98845&text_color=52616b&bg_color=f6f7f2" alt="5oir5bif top languages" />
-
-</div>
-
----
-
 ### Current Build Taste
 
 <table>
   <tr>
-    <td width="25%" align="center"><b>Quiet UI</b><br />dense, readable, direct</td>
-    <td width="25%" align="center"><b>Local AI</b><br />useful tools over spectacle</td>
-    <td width="25%" align="center"><b>DeFi Logic</b><br />risk, return, execution</td>
-    <td width="25%" align="center"><b>Tiny Details</b><br />moduomoduo~~~</td>
+    <td width="33%" align="center"><b>Quiet UI</b><br />dense, readable, direct</td>
+    <td width="33%" align="center"><b>Local AI</b><br />useful tools over spectacle</td>
+    <td width="33%" align="center"><b>DeFi Logic</b><br />risk, return, execution</td>
   </tr>
 </table>
 
