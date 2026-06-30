@@ -10,7 +10,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1f2933,45:53705b,100:c98845&text=5oir5bif&fontAlign=50&fontAlignY=38&fontSize=72&fontColor=ffffff&desc=AI%20%2F%20Software%20Development%20%2F%20DeFi&descAlign=50&descAlignY=58&descSize=18)
 
-<a href="https://linktr.ee/">
+<a href="https://linktr.ee/5oir5bif">
   <img alt="Linktree" src="https://img.shields.io/badge/Contact-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=111111" />
 </a>
 <a href="https://github.com/5oir5bif/autobbq">
